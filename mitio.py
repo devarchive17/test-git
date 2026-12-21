@@ -1,1 +1,0 @@
-print("mi tio me quiere.py")
